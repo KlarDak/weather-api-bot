@@ -1,0 +1,6 @@
+/node_modules
+/old
+pja-package.json
+test.js
+.env
+/tmp

@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body {
+    width: 800px;
+    height: 600px;
+    padding: 0;
+    margin: 0;
+    /* background: url('moscow_bg.jpg'); */
+}
+
+img.bg_image {
+    width: 800px;
+    height: 600px;
+    object-fit: cover;
+    object-position: center;
+}
+
+p {
+    font-family: 'Open Sans', sans-serif;
+    color: white;
+    text-shadow: 0 0 3px black;
+}
+
+div.overlay {
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, .68);
+}
+
+div:not(.overlay), img, svg, p {
+    padding: 0;
+    margin: 0;
+    position: fixed;
+}
+
+div.background_image {
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, .68);
+}
+
+div.location {
+    top: 61px;
+    left: 0;
+    height: 47px;
+    width: 190px;
+    background: rgba(20, 20, 20, .65);
+    display: flex;
+    border-radius: 0 12px 12px 0;
+    box-shadow: 0 0 4px 0 rgba(0, 0, 0, .25);
+}
+
+div.location_red {
+    background: rgba(38, 5, 5, .65);
+    width: 48px;
+    height: 47px;
+    border-radius: 0 20px 20px 0;
+}
+
+p.location_city {
+    top: 67px;
+    left: 57px;
+    font-size: 14px;
+    font-weight: bold;
+    color: rgb(161, 161, 161);
+}
+
+p.location_time {
+    top: 87px;
+    left: 95px;
+    font-size: 10px;
+    font-weight: bold;
+    color: rgb(161, 161, 161);
+}
+
+div.location svg.icon {
+    width: 20px;
+    height: 20px;
+    top: 75px;
+    left: 14px;
+    color: rgb(173, 0, 0);
+}
+
+p.weather_temp {
+    top: 198px;
+    left: 285px;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+svg.weather_icon {
+    width: 48px;
+    height: 48px;
+    top: 205px;
+    left: 463px;
+    color: #ffffff;
+}
+
+p.weather_condition {
+    top: 260px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(187, 187, 187);
+}
+
+p.weather_details {
+    top: 304px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(130, 130, 130);
+}
+
+div.weather_info_details {
+    top: 355px;
+    left: 184px;
+    width: 432px;
+    height: 56px;
+    background: rgba(20, 20, 20, .77);
+    border-radius: 12px;
+    box-shadow: 0 0 4px 0 rgba(0, 0, 0, .25);
+}
+
+div.weather_info_details {
+    display: inline-block;
+}
+
+div.humidity {
+    top: 368px;
+    left: 209px;
+}
+
+div.humidity svg {
+    width: 24px;
+    height: 24px;
+    top: 369px;
+    left: 209px;
+    color: rgb(161, 161, 161);
+}
+
+p.humidity_value {
+    top: 371px;
+    left: 244px;
+    color: rgb(161, 161, 161);
+    font-size: 14px;
+}
+
+div.pressure svg {
+    top: 368px;
+    left: 313px;
+    height: 26px;
+    width: 26px;
+    color: rgb(161, 161, 161);
+}
+
+p.pressure_value {
+    top: 371px;
+    left: 348px;
+    color: rgb(161, 161, 161);
+    font-size: 14px;
+}
+
+div.wind svg {
+    top: 368px;
+    left: 472px;
+    height: 26px;
+    width: 26px;
+    color: rgb(161, 161, 161);
+}
+
+p.wind_value {
+    top: 371px;
+    left: 508px;
+    color: rgb(161, 161, 161);
+    font-size: 14px;
+    
+}

@@ -1,0 +1,21 @@
+{
+  "name": "weather-bot-api",
+  "version": "1.0.0",
+  "description": "Библиотека для связи бота в Телеграм и WeatherAPI",
+  "main": "weatherServer.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --watch",
+    "start": "node ./app/app.js"
+  },
+  "author": "CNS",
+  "license": "ISC",
+  "dependencies": {
+    "@types/express": "^5.0.3",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "playwright": "^1.55.1",
+    "uuid": "^13.0.0"
+  }
+}
